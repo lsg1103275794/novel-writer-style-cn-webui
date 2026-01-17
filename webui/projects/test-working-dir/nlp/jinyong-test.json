@@ -1,0 +1,27 @@
+{
+  "metadata": {
+    "filename": "jinyong.txt",
+    "timestamp": "2026-01-17T11:58:00.000Z",
+    "totalCharacters": 1500,
+    "totalWords": 800
+  },
+  "vocabulary": {
+    "uniqueWords": 450,
+    "avgWordLength": 2.1,
+    "lexicalDiversity": 0.56
+  },
+  "syntax": {
+    "avgSentenceLength": 15.2,
+    "sentenceLengthVariance": 8.5,
+    "complexSentenceRatio": 0.35
+  },
+  "sentiment": {
+    "overallPolarity": 0.15,
+    "emotionalIntensity": 0.62,
+    "sentimentDistribution": {
+      "positive": 0.45,
+      "neutral": 0.35,
+      "negative": 0.20
+    }
+  }
+}

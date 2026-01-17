@@ -1,0 +1,89 @@
+{
+  "styleName": "测试风格",
+  "sourceAuthor": "金庸",
+  "analysisDate": "2026-01-17T12:00:00Z",
+  "sampleFiles": ["jinyong.txt"],
+  "sampleWordCount": 800,
+  "sampleCharCount": 1500,
+  "confidence": 0.72,
+
+  "vocabulary": {
+    "uniqueWords": 450,
+    "avgWordLength": 2.1,
+    "lexicalDiversity": 0.56,
+    "formalityLevel": 0.7,
+    "colloquialismRate": 0.3,
+    "emotionalTone": "slightly_positive",
+    "domainTerms": [],
+    "topWords": []
+  },
+
+  "syntax": {
+    "avgSentenceLength": 15.2,
+    "sentenceLengthVariance": 8.5,
+    "complexSentenceRatio": 0.35,
+    "lengthDistribution": {
+      "short": 0.35,
+      "medium": 0.4,
+      "long": 0.25
+    },
+    "complexityScore": 0.6,
+    "punctuationStyle": {
+      "comma": 0.4,
+      "period": 0.35,
+      "exclamation": 0.1,
+      "question": 0.1,
+      "ellipsis": 0.05
+    }
+  },
+
+  "sentiment": {
+    "overallPolarity": 0.15,
+    "emotionalIntensity": 0.62,
+    "sentimentDistribution": {
+      "positive": 0.45,
+      "neutral": 0.35,
+      "negative": 0.20
+    },
+    "toneCharacteristics": "balanced_with_positive_bias"
+  },
+
+  "narrative": {
+    "preferredPOV": "third_person",
+    "tensePreference": "past_tense",
+    "narrativeDistance": "medium",
+    "dialogueRatio": 0.35,
+    "innerMonologueFreq": 0.2
+  },
+
+  "description": {
+    "sensoryBalance": {
+      "visual": 0.6,
+      "auditory": 0.2,
+      "tactile": 0.1,
+      "olfactory": 0.05,
+      "gustatory": 0.05
+    },
+    "detailLevel": 0.7,
+    "metaphorFrequency": 0.25,
+    "environmentFocus": 0.6,
+    "characterFocus": 0.8
+  },
+
+  "rhythm": {
+    "avgParagraphLength": 120,
+    "paceVariation": 0.5,
+    "tensionCurve": "gradual_buildup",
+    "transitionStyle": "smooth",
+    "climaxIntensity": 0.75
+  },
+
+  "styleCharacteristics": {
+    "语言风格": "中等雅致",
+    "叙述风格": "客观平衡",
+    "节奏风格": "张弛适度",
+    "情感风格": "理性中带感性"
+  },
+
+  "notes": "基于小样本分析生成,置信度中等。建议使用更大样本量(至少10,000字)进行完整风格学习以提高准确度。"
+}

@@ -1,0 +1,75 @@
+{
+  "vocabulary": {
+    "totalTokens": 43,
+    "uniqueTokens": 42,
+    "topWords": [
+      "0.35",
+      "metadata",
+      "filename",
+      "jinyong",
+      "txt",
+      "timestamp",
+      "2026",
+      "01",
+      "17",
+      "T",
+      "11",
+      "58",
+      "00.000",
+      "Z",
+      "totalCharacters",
+      "1500",
+      "totalWords",
+      "800",
+      "vocabulary",
+      "uniqueWords",
+      "450",
+      "avgWordLength",
+      "2.1",
+      "lexicalDiversity",
+      "0.56",
+      "syntax",
+      "avgSentenceLength",
+      "15.2",
+      "sentenceLengthVariance",
+      "8.5",
+      "complexSentenceRatio",
+      "sentiment",
+      "overallPolarity",
+      "0.15",
+      "emotionalIntensity",
+      "0.62",
+      "sentimentDistribution",
+      "positive",
+      "0.45",
+      "neutral",
+      "negative",
+      "0.20"
+    ],
+    "vocabularyRichness": 0.9767441860465116,
+    "wordFrequency": {}
+  },
+  "syntax": {
+    "sentenceCount": 13,
+    "avgSentenceLength": 44.15384615384615,
+    "lengthDistribution": {
+      "short": 0,
+      "medium": 0.23076923076923078,
+      "long": 0.7692307692307693
+    },
+    "stdDeviation": 29.34520447434343,
+    "punctuationStyle": {},
+    "punctuationCounts": {}
+  },
+  "sentiment": {
+    "sentimentScore": 0,
+    "emotionalTone": "neutral",
+    "positiveWords": 0,
+    "negativeWords": 0,
+    "neutralWords": 588
+  },
+  "metadata": {
+    "textLength": 588,
+    "analyzedAt": "2026-01-17T03:59:22.513Z"
+  }
+}

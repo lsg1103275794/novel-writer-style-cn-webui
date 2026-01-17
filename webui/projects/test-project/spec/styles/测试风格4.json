@@ -1,0 +1,243 @@
+{
+  "styleName": "测试风格4",
+  "sourceType": "NLP Analysis",
+  "analysisDate": "2026-01-16T20:30:22.219Z",
+  "sampleWordCount": 5942,
+  "confidence": 0.85,
+  "metadata": {
+    "totalTokens": 1327,
+    "uniqueTokens": 691,
+    "sentenceCount": 64,
+    "textLength": 5942,
+    "vocabularyRichness": 0.52
+  },
+  "vocabulary": {
+    "topWords": [
+      "的",
+      "AI",
+      "你",
+      "a",
+      "用",
+      "技能",
+      "with",
+      "The",
+      "在",
+      "and",
+      "the",
+      "代码",
+      "了",
+      "skillset",
+      "写",
+      "developer",
+      "code",
+      "工具",
+      "skills",
+      "是",
+      "is",
+      "A",
+      "of",
+      "优化",
+      "SkillSet",
+      "领域",
+      "skill",
+      "生成",
+      "10",
+      "项目",
+      "最佳",
+      "还",
+      "Image",
+      "Generation",
+      "Prompt",
+      "就",
+      "API",
+      "架构",
+      "实践",
+      "测试",
+      "2",
+      "init",
+      "场景",
+      "generator",
+      "claude",
+      "一",
+      "键",
+      "助手",
+      "glowing",
+      "screens"
+    ],
+    "domainTerms": [
+      "AI",
+      "skillset",
+      "developer",
+      "code",
+      "skills",
+      "SkillSet",
+      "API",
+      "claude",
+      "generator",
+      "Image",
+      "Generation",
+      "Prompt"
+    ],
+    "emotionalTone": "positive",
+    "formalityLevel": 0.6,
+    "colloquialismRate": 0.3,
+    "technicalTermRatio": 0.45,
+    "bilingualCharacteristic": true,
+    "chineseEnglishMixRatio": 0.5
+  },
+  "syntax": {
+    "avgSentenceLength": 91.03,
+    "lengthDistribution": {
+      "short": 0.078,
+      "medium": 0.172,
+      "long": 0.75
+    },
+    "complexityScore": 0.75,
+    "sentenceVariability": 0.92,
+    "punctuationStyle": {
+      "exclamation": 0.125,
+      "comma": 0.292,
+      "question": 0.063,
+      "colon": 0.25,
+      "dash": 0.028,
+      "enumeration": 0.076,
+      "parenthesis": 0.152,
+      "period": 0.014
+    },
+    "preferredPunctuation": [
+      "逗号（，）",
+      "冒号（：）",
+      "感叹号（！）",
+      "括号（（））"
+    ],
+    "sentenceStructure": "以长句为主，结构复杂，信息密度高"
+  },
+  "narrative": {
+    "preferredPOV": "second_person",
+    "tensePreference": "present_tense",
+    "narrativeDistance": "close",
+    "dialogueRatio": 0.15,
+    "innerMonologueFreq": 0.05,
+    "instructionalTone": true,
+    "directAddress": true,
+    "technicalExplanationStyle": "详细且结构化"
+  },
+  "description": {
+    "sensoryBalance": {
+      "visual": 0.3,
+      "auditory": 0.1,
+      "tactile": 0.05,
+      "conceptual": 0.55
+    },
+    "detailLevel": 0.8,
+    "metaphorFrequency": 0.1,
+    "technicalDescriptionStyle": "精确、专业",
+    "exampleUsageFrequency": 0.6,
+    "codeSnippetInclusion": true
+  },
+  "rhythm": {
+    "avgParagraphLength": 150,
+    "paceVariation": 0.4,
+    "tensionCurve": "gradual_buildup",
+    "transitionStyle": "logical_progression",
+    "informationDensity": 0.85,
+    "structuralOrganization": "高度结构化，层次分明"
+  },
+  "styleCharacteristics": {
+    "primaryStyle": "技术文档风格",
+    "secondaryStyles": [
+      "教学指导",
+      "工具说明"
+    ],
+    "languageFeatures": {
+      "bilingualIntegration": "中英文混合，技术术语保留英文",
+      "technicalPrecision": "高度专业和精确",
+      "instructionalClarity": "清晰的指导性语言",
+      "structuredPresentation": "严谨的结构化呈现"
+    },
+    "communicationStyle": {
+      "tone": "专业、友好、指导性",
+      "formality": "中等正式",
+      "engagement": "直接对话式",
+      "expertise": "技术专家视角"
+    }
+  },
+  "writingGuidelines": {
+    "sentenceConstruction": {
+      "preferLongSentences": true,
+      "averageLength": "80-100字",
+      "complexStructure": true,
+      "informationDensity": "高"
+    },
+    "punctuationUsage": {
+      "commaForClauses": "频繁使用逗号分隔子句",
+      "colonForExplanation": "常用冒号引入解释",
+      "exclamationForEmphasis": "适度使用感叹号强调",
+      "parenthesesForDetails": "使用括号补充细节"
+    },
+    "vocabularySelection": {
+      "technicalTerms": "保留英文技术术语",
+      "chinesePhrasing": "中文表达为主框架",
+      "domainSpecific": "使用领域专用词汇",
+      "consistentTerminology": "保持术语一致性"
+    },
+    "contentOrganization": {
+      "hierarchicalStructure": "明确的层次结构",
+      "logicalFlow": "逻辑清晰的信息流",
+      "exampleDriven": "大量使用示例说明",
+      "stepByStep": "分步骤详细说明"
+    },
+    "emotionalExpression": {
+      "positiveOrientation": "整体积极正面",
+      "encouragingTone": "鼓励性语气",
+      "professionalDistance": "保持专业距离",
+      "enthusiasm": "对技术保持热情"
+    }
+  },
+  "applicationScenarios": [
+    "技术文档编写",
+    "API 使用指南",
+    "工具说明文档",
+    "教程和培训材料",
+    "技术博客文章",
+    "代码注释和文档",
+    "项目 README 文件"
+  ],
+  "strengthsAndLimitations": {
+    "strengths": [
+      "信息密度高，内容丰富",
+      "结构清晰，层次分明",
+      "技术准确性强",
+      "指导性强，易于理解",
+      "中英文结合恰当"
+    ],
+    "limitations": [
+      "句子偏长，可能影响可读性",
+      "技术性强，不适合通用读者",
+      "缺少生动的故事性元素",
+      "情感表达较为克制"
+    ],
+    "bestUseCases": [
+      "面向开发者的技术文档",
+      "需要详细说明的工具指南",
+      "结构化的教学材料"
+    ]
+  },
+  "optimizationSuggestions": {
+    "forReadability": [
+      "适当拆分过长句子（>150字）",
+      "增加段落间的视觉间隔",
+      "使用更多的列表和要点"
+    ],
+    "forEngagement": [
+      "增加实际应用案例",
+      "加入更多的互动元素",
+      "适当使用视觉辅助"
+    ],
+    "forAccessibility": [
+      "为技术术语提供解释",
+      "添加术语表",
+      "考虑不同技术水平的读者"
+    ]
+  }
+}

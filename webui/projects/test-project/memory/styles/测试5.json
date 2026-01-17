@@ -1,0 +1,205 @@
+{
+  "styleName": "测试5",
+  "sourceAuthor": "未知",
+  "analysisDate": "2026-01-17T02:46:44.460Z",
+  "sampleFiles": [
+    "samples/uploads/00_总纲.md"
+  ],
+  "sampleWordCount": 3707,
+  "confidence": 0.82,
+
+  "vocabulary": {
+    "totalTokens": 1313,
+    "uniqueTokens": 614,
+    "vocabularyRichness": 0.47,
+    "topWords": [
+      "门", "记忆", "系统", "规则", "玩家", "时间", "建立", "核心",
+      "碎片", "认知", "机制", "能力", "门印", "情绪", "抹除",
+      "第四", "存在", "CP", "镜像", "大纲", "正文", "门域", "保留"
+    ],
+    "domainTerms": [
+      "门域", "轮回层级", "十二门试验", "门印能力", "认知日志",
+      "碎片", "逆向推演", "死亡倒影", "概率缝合", "记忆重编程",
+      "认知污染", "系统植入", "副本世界"
+    ],
+    "emotionalTone": "positive",
+    "formalityLevel": 0.75,
+    "colloquialismRate": 0.25,
+    "technicalDensity": 0.68,
+    "abstractConceptRate": 0.72
+  },
+
+  "syntax": {
+    "sentenceCount": 15,
+    "avgSentenceLength": 245.33,
+    "lengthDistribution": {
+      "short": 0.0,
+      "medium": 0.67,
+      "long": 0.33
+    },
+    "complexityScore": 0.75,
+    "stdDeviation": 626.54,
+    "punctuationStyle": {
+      "comma": 0.30,
+      "period": 0.01,
+      "dash": 0.04,
+      "colon": 0.44,
+      "pause": 0.02,
+      "parenthesis": 0.19
+    },
+    "listStructureFrequency": 0.85,
+    "nestedStructureRate": 0.60
+  },
+
+  "narrative": {
+    "preferredPOV": "omniscient_third_person",
+    "tensePreference": "present_tense",
+    "narrativeDistance": "close",
+    "narrativeStyle": "设定导向型叙述",
+    "worldBuildingDensity": 0.90,
+    "characterFocus": 0.65,
+    "plotMechanismFocus": 0.85,
+    "infoDeliveryStyle": "structured_exposition"
+  },
+
+  "description": {
+    "descriptionStyle": "概念性描述为主",
+    "visualImagery": 0.40,
+    "abstractConcepts": 0.80,
+    "mechanismExplanation": 0.85,
+    "emotionalDepth": 0.55,
+    "sensoryBalance": {
+      "visual": 0.45,
+      "auditory": 0.10,
+      "tactile": 0.10,
+      "conceptual": 0.85
+    },
+    "metaphorFrequency": 0.35,
+    "symbolismDensity": 0.65
+  },
+
+  "rhythm": {
+    "avgParagraphLength": 120,
+    "paceVariation": 0.35,
+    "informationDensity": 0.90,
+    "structuralRhythm": "分段式节奏",
+    "tensionCurve": "阶梯式递进",
+    "transitionStyle": "章节化分割",
+    "climaxIntensity": 0.70,
+    "breathingSpace": 0.30
+  },
+
+  "thematicElements": {
+    "primaryThemes": [
+      "记忆与认知",
+      "真实与虚假",
+      "系统与自由意志",
+      "身份认同",
+      "规则与突破"
+    ],
+    "genreMarkers": [
+      "无限流",
+      "悬疑推理",
+      "赛博朋克",
+      "哲学思辨",
+      "副本世界观"
+    ],
+    "toneCharacteristics": [
+      "理性分析",
+      "规则严谨",
+      "逻辑清晰",
+      "概念密集",
+      "悬念营造"
+    ]
+  },
+
+  "structuralPatterns": {
+    "organizationStyle": "大纲式结构",
+    "headingUsage": 0.90,
+    "bulletPointFrequency": 0.75,
+    "sectionDivision": "清晰分层",
+    "hierarchyDepth": 4,
+    "crossReferencing": 0.60,
+    "worldBuildingDocumentation": "详尽系统化"
+  },
+
+  "styleParameters": {
+    "formalityScore": 0.75,
+    "complexityScore": 0.78,
+    "densityScore": 0.88,
+    "clarityScore": 0.85,
+    "emotionalIntensity": 0.50,
+    "intellectualDepth": 0.90,
+    "paceCompactness": 0.65,
+    "conceptualAbstraction": 0.82
+  },
+
+  "characterizationStyle": {
+    "characterIntroductionMethod": "简明扼要",
+    "abilityDescriptionStyle": "机制化说明",
+    "psychologicalDepth": 0.60,
+    "backstoryDensity": 0.45,
+    "traitClarification": 0.85,
+    "relationshipDynamics": 0.55
+  },
+
+  "writingTechniques": {
+    "infoExposition": "分层展示",
+    "worldBuildingMethod": "规则先行",
+    "mysteryConstruction": "悬念铺垫",
+    "logicalConsistency": 0.95,
+    "ruleClarification": 0.90,
+    "foreshadowing": 0.70,
+    "payoffSetup": 0.75
+  },
+
+  "sentiment": {
+    "sentimentScore": 0.33,
+    "emotionalTone": "positive",
+    "positiveWords": 2,
+    "negativeWords": 1,
+    "neutralWords": 3704,
+    "overallMood": "冷静理性中带期待感",
+    "tensionLevel": 0.60
+  },
+
+  "specialFeatures": [
+    "高度结构化的世界观设定",
+    "规则系统的精密设计",
+    "概念密集的信息传达",
+    "悬疑要素的系统性布局",
+    "多层次的叙事框架",
+    "CP线与主线的并行推进标注",
+    "门域机制的详细阐释"
+  ],
+
+  "recommendedUsage": {
+    "bestFor": [
+      "无限流小说大纲创作",
+      "系统流世界观设定",
+      "悬疑推理框架搭建",
+      "规则系统设计",
+      "副本机制说明"
+    ],
+    "writingContext": "适合用于创作结构严密、逻辑性强的无限流/系统流小说大纲",
+    "strengthAreas": [
+      "规则系统设计",
+      "世界观架构",
+      "悬念布局",
+      "信息层次化呈现"
+    ],
+    "limitationAreas": [
+      "情感细腻描写",
+      "日常对话刻画",
+      "环境氛围渲染"
+    ]
+  },
+
+  "qualityMetrics": {
+    "sampleQuality": "良好",
+    "featureCoverage": 0.80,
+    "consistencyScore": 0.88,
+    "confidenceLevel": 0.82,
+    "analysisCompleteness": 0.85
+  }
+}

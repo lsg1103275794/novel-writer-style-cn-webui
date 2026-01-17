@@ -1,0 +1,93 @@
+{
+  "vocabulary": {
+    "totalTokens": 184,
+    "uniqueTokens": 105,
+    "topWords": [
+      "的",
+      "目录",
+      "学习",
+      "作品",
+      "txt",
+      "样本",
+      "文件",
+      "风格",
+      "1",
+      "2",
+      "3",
+      "md",
+      "style",
+      "使用",
+      "建议",
+      "作者",
+      "novel",
+      "请",
+      "⚠️",
+      "质量",
+      "用于",
+      "小说",
+      "文本文件",
+      "author",
+      "work",
+      "参考",
+      "格式",
+      "编码",
+      "内容",
+      "文本",
+      "4",
+      "至少",
+      "000",
+      "字",
+      "使用方法",
+      "分析",
+      "版权",
+      "效果",
+      "这个",
+      "存放",
+      "要",
+      "结构",
+      "samples",
+      "a",
+      "A",
+      "b",
+      "B",
+      "reference",
+      "target",
+      "要求"
+    ],
+    "vocabularyRichness": 0.5706521739130435,
+    "wordFrequency": {}
+  },
+  "syntax": {
+    "sentenceCount": 21,
+    "avgSentenceLength": 33.142857142857146,
+    "lengthDistribution": {
+      "short": 0.14285714285714285,
+      "medium": 0.3333333333333333,
+      "long": 0.5238095238095238
+    },
+    "stdDeviation": 21.105178782198728,
+    "punctuationStyle": {
+      "。": 0.36363636363636365,
+      "，": 0.45454545454545453,
+      "、": 0.09090909090909091,
+      "：": 0.09090909090909091
+    },
+    "punctuationCounts": {
+      "。": 4,
+      "，": 5,
+      "、": 1,
+      "：": 1
+    }
+  },
+  "sentiment": {
+    "sentimentScore": 0,
+    "emotionalTone": "neutral",
+    "positiveWords": 0,
+    "negativeWords": 0,
+    "neutralWords": 739
+  },
+  "metadata": {
+    "textLength": 739,
+    "analyzedAt": "2026-01-15T23:04:44.846Z"
+  }
+}

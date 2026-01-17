@@ -1,0 +1,103 @@
+{
+  "vocabulary": {
+    "totalTokens": 1327,
+    "uniqueTokens": 691,
+    "topWords": [
+      "的",
+      "AI",
+      "你",
+      "a",
+      "用",
+      "技能",
+      "with",
+      "The",
+      "在",
+      "and",
+      "the",
+      "代码",
+      "了",
+      "skillset",
+      "写",
+      "developer",
+      "code",
+      "工具",
+      "skills",
+      "是",
+      "is",
+      "A",
+      "of",
+      "优化",
+      "SkillSet",
+      "领域",
+      "skill",
+      "生成",
+      "10",
+      "项目",
+      "最佳",
+      "还",
+      "Image",
+      "Generation",
+      "Prompt",
+      "就",
+      "API",
+      "架构",
+      "实践",
+      "测试",
+      "2",
+      "init",
+      "场景",
+      "generator",
+      "claude",
+      "一",
+      "键",
+      "助手",
+      "glowing",
+      "screens"
+    ],
+    "vocabularyRichness": 0.520723436322532,
+    "wordFrequency": {}
+  },
+  "syntax": {
+    "sentenceCount": 64,
+    "avgSentenceLength": 91.03125,
+    "lengthDistribution": {
+      "short": 0.078125,
+      "medium": 0.171875,
+      "long": 0.75
+    },
+    "stdDeviation": 83.76023391630592,
+    "punctuationStyle": {
+      "！": 0.125,
+      "，": 0.2916666666666667,
+      "？": 0.0625,
+      "：": 0.25,
+      "—": 0.027777777777777776,
+      "、": 0.0763888888888889,
+      "（": 0.0763888888888889,
+      "）": 0.0763888888888889,
+      "。": 0.013888888888888888
+    },
+    "punctuationCounts": {
+      "！": 18,
+      "，": 42,
+      "？": 9,
+      "：": 36,
+      "—": 4,
+      "、": 11,
+      "（": 11,
+      "）": 11,
+      "。": 2
+    }
+  },
+  "sentiment": {
+    "sentimentScore": 0.3333333333333333,
+    "emotionalTone": "positive",
+    "positiveWords": 2,
+    "negativeWords": 1,
+    "neutralWords": 5939
+  },
+  "metadata": {
+    "textLength": 5942,
+    "analyzedAt": "2026-01-16T20:30:22.219Z"
+  }
+}
