@@ -1,0 +1,23 @@
+{
+  "name": "novel-webui",
+  "version": "1.0.0",
+  "description": "Novel Writer Style CN - WebUI 工作流界面",
+  "scripts": {
+    "dev": "concurrently \"npm run server\" \"npm run client\"",
+    "server": "cd server && npm run dev",
+    "client": "cd client && npm run dev",
+    "build": "cd client && npm run build",
+    "start": "cd server && npm start"
+  },
+  "keywords": [
+    "novel",
+    "webui",
+    "style-learning",
+    "workflow"
+  ],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}

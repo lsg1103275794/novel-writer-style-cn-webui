@@ -1,5 +1,67 @@
 # 更新日志
 
+## [0.23.0-webui] - 2026-08-20
+
+### 🔧 补全：WebUI 前后端源码
+
+#### 问题背景
+
+- **问题**：本仓库自建立起只有一个提交（`5486207 docs: add WebUI README`），仅包含 README、`webui/client/dist/` 构建产物与测试数据，**前后端源码从未提交**
+- **后果**：README 指示 `cd webui/server && npm install`，但该目录下没有 `package.json`；克隆本仓库无法运行 WebUI
+- **根本原因**：源码提交在 CLI 仓库（`novel-writer-style-cn`）的 `v0.23.0-webui` 标签（提交 `c0d4b99`）中，该提交从未推送；新建本仓库时只带过来了 README，源码留在了 CLI 仓库
+- **排除项**：经 `git check-ignore` 验证，`.gitignore` 不匹配任何源码路径，与忽略规则无关
+
+#### 补全内容
+
+新增 **48 个源码文件**，来源为 CLI 仓库 `v0.23.0-webui`：
+
+```
+webui/
+├── package.json / package-lock.json     # 工作区脚本（concurrently 并行启动）
+├── start.ps1 / start.sh / stop.sh
+├── restart-server.ps1
+├── server/                              # Express 5 + Socket.IO（CommonJS）
+│   ├── package.json / package-lock.json
+│   ├── .env.example / ENV_GUIDE.md
+│   └── src/
+│       ├── index.js                     # 服务入口，默认端口 6988
+│       ├── routes/                      # claude-ws / nlp / projects / upload
+│       ├── services/                    # claude-executor / file-validator / project-manager
+│       └── utils/cli-wrapper.js         # 调用 novel CLI
+└── client/                              # React + Vite + Tailwind
+    ├── package.json / package-lock.json
+    ├── vite.config.js / tailwind.config.js / postcss.config.js
+    ├── eslint.config.js / index.html
+    └── src/
+        ├── App.jsx / main.jsx
+        ├── components/                  # Header / Sidebar / MainPanel / LogConsole / Toast / WorkingDirectorySelector
+        ├── hooks/                       # useSocket / useClaudeExecution
+        ├── stores/                      # ai / project / socket / theme / workflow
+        └── utils/                       # api.js / paths.js
+```
+
+#### 未包含
+
+按"只提交源码"原则排除：测试数据（`webui/projects/test-project/`）、截图目录（`webui/screenshots/`、`webui/test-screenshots/`）、过程文档（`webui/webui_docs/`）。`webui/server/.env` 由 `.gitignore` 排除，仅提交 `.env.example`。
+
+#### 验证结果
+
+```bash
+cd webui/server && npm install   # ✓
+cd ../client   && npm install    # ✓
+cd ../server   && node src/index.js
+# ✓ http://localhost:6988，Socket.IO 与 Claude WS(/ws/claude) 均就绪
+# ✓ GET /api/projects 返回 200
+```
+
+#### 依赖说明
+
+- **server**：express ^5.2.1、socket.io ^4.8.3、multer ^2.0.2、cors、dotenv、ws
+- **client**：React + Vite + Tailwind（详见 `webui/client/package.json`）
+- 环境变量：`PORT`（默认 6988）、`NODE_ENV`、`NOVEL_CLI_PATH`、`PROJECT_ROOT`
+
+---
+
 ## [0.22.3] - 2026-01-16
 
 ### ✨ 新增：CLI 命令集成到 Gemini/Qwen 平台

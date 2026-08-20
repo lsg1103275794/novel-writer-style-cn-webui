@@ -1,0 +1,366 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Apple 风格基础样式 */
+:root {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* 黑暗模式 (默认) */
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: #1c1c1e;
+  color: #ffffff;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* 亮色模式 */
+body.light {
+  background-color: #f2f2f7;
+  color: #000000;
+}
+
+/* 滚动条样式 - 黑暗模式 */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #2c2c2e;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #48484a;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #636366;
+}
+
+/* 亮色模式滚动条 */
+body.light ::-webkit-scrollbar-track {
+  background: #e5e5e5;
+}
+
+body.light ::-webkit-scrollbar-thumb {
+  background: #c6c6c8;
+}
+
+body.light ::-webkit-scrollbar-thumb:hover {
+  background: #8e8e93;
+}
+
+/* 选择文本样式 */
+::selection {
+  background-color: rgba(10, 132, 255, 0.3);
+  color: inherit;
+}
+
+/* 动画类 */
+.animate-fade-in {
+  animation: fadeIn 0.3s ease-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.3s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 工作流步骤卡片 */
+.step-card {
+  @apply rounded-xl p-4 transition-all duration-300;
+}
+
+.step-card.dark {
+  @apply bg-dark-surface border border-dark-border;
+}
+
+.step-card.light {
+  @apply bg-light-surface border border-light-border;
+}
+
+.step-card:hover {
+  @apply transform scale-[1.02];
+}
+
+/* 状态指示器 */
+.status-indicator {
+  @apply w-3 h-3 rounded-full;
+}
+
+.status-indicator.pending {
+  @apply bg-gray-500;
+}
+
+.status-indicator.active {
+  @apply bg-accent-blue animate-pulse;
+}
+
+.status-indicator.completed {
+  @apply bg-accent-green;
+}
+
+.status-indicator.error {
+  @apply bg-accent-red;
+}
+
+/* 日志控制台 */
+.log-console {
+  @apply font-mono text-sm overflow-auto;
+  max-height: 300px;
+}
+
+.log-line {
+  @apply py-0.5 px-2 border-l-2;
+}
+
+.log-line.info {
+  @apply border-accent-blue text-dark-text-secondary;
+}
+
+.log-line.success {
+  @apply border-accent-green text-accent-green;
+}
+
+.log-line.error {
+  @apply border-accent-red text-accent-red;
+}
+
+.log-line.warning {
+  @apply border-accent-orange text-accent-orange;
+}
+
+/* 按钮样式 */
+.btn {
+  @apply px-4 py-2 rounded-lg font-medium transition-all duration-200;
+}
+
+.btn-primary {
+  @apply bg-accent-blue text-white hover:bg-blue-600 active:scale-95;
+}
+
+.btn-secondary {
+  @apply bg-dark-elevated text-dark-text-primary hover:bg-dark-border active:scale-95;
+}
+
+body.light .btn-secondary {
+  @apply bg-light-border text-light-text-primary hover:bg-gray-300;
+}
+
+/* 响应式布局 */
+@media (max-width: 768px) {
+  .sidebar {
+    @apply fixed left-0 top-0 z-50 h-full w-64 transform -translate-x-full transition-transform duration-300;
+  }
+
+  .sidebar.open {
+    @apply translate-x-0;
+  }
+
+  .sidebar-overlay {
+    @apply fixed inset-0 bg-black/50 z-40;
+  }
+
+  .main-content {
+    @apply w-full;
+  }
+
+  .log-console {
+    max-height: 200px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .sidebar {
+    @apply w-56;
+  }
+}
+
+@media (min-width: 1025px) {
+  .sidebar {
+    @apply w-64;
+  }
+}
+
+/* AI 输出面板样式 */
+.ai-output-panel {
+  @apply relative overflow-hidden;
+}
+
+.ai-output-panel::before {
+  content: '';
+  @apply absolute inset-0 bg-gradient-to-b from-transparent to-black/10 pointer-events-none;
+}
+
+.ai-typing-cursor {
+  @apply inline-block w-2 h-5 bg-accent-blue ml-1;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 50% { opacity: 1; }
+  51%, 100% { opacity: 0; }
+}
+
+/* Toast 通知样式 */
+.toast {
+  @apply fixed bottom-4 right-4 px-4 py-3 rounded-xl shadow-lg z-50;
+  animation: toastIn 0.3s ease-out;
+}
+
+.toast.dark {
+  @apply bg-dark-elevated border border-dark-border text-dark-text-primary;
+}
+
+.toast.light {
+  @apply bg-white border border-light-border text-light-text-primary shadow-md;
+}
+
+.toast.success {
+  @apply border-l-4 border-l-accent-green;
+}
+
+.toast.error {
+  @apply border-l-4 border-l-accent-red;
+}
+
+.toast.warning {
+  @apply border-l-4 border-l-accent-orange;
+}
+
+.toast.info {
+  @apply border-l-4 border-l-accent-blue;
+}
+
+@keyframes toastIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* 进度条样式 */
+.progress-bar {
+  @apply relative h-2 bg-dark-border rounded-full overflow-hidden;
+}
+
+body.light .progress-bar {
+  @apply bg-light-border;
+}
+
+.progress-bar-fill {
+  @apply absolute left-0 top-0 h-full bg-accent-blue rounded-full transition-all duration-500;
+}
+
+.progress-bar-fill.completed {
+  @apply bg-accent-green;
+}
+
+/* 加载动画 */
+.loading-spinner {
+  @apply w-5 h-5 border-2 border-dark-text-tertiary border-t-accent-blue rounded-full;
+  animation: spin 1s linear infinite;
+}
+
+body.light .loading-spinner {
+  @apply border-light-text-tertiary border-t-accent-blue;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* 输入框焦点样式 */
+input:focus, textarea:focus, select:focus {
+  @apply ring-2 ring-accent-blue/30;
+}
+
+/* 卡片悬浮效果 */
+.card-hover {
+  @apply transition-all duration-200;
+}
+
+.card-hover:hover {
+  @apply transform -translate-y-1 shadow-lg;
+}
+
+/* AI 平台选择卡片 */
+.platform-card {
+  @apply text-center transition-all duration-200;
+}
+
+.platform-card.selected {
+  @apply ring-2 ring-accent-blue shadow-lg shadow-accent-blue/20;
+}
+
+.platform-card.disabled {
+  @apply opacity-50 cursor-not-allowed;
+}
+
+/* 滑块样式 */
+input[type="range"] {
+  @apply w-full h-2 bg-dark-border rounded-lg appearance-none cursor-pointer;
+}
+
+body.light input[type="range"] {
+  @apply bg-light-border;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  @apply w-4 h-4 bg-accent-blue rounded-full appearance-none cursor-pointer;
+  -webkit-appearance: none;
+}
+
+input[type="range"]::-webkit-slider-thumb:hover {
+  @apply bg-blue-600;
+}
+
+/* 工具提示 */
+.tooltip {
+  @apply relative;
+}
+
+.tooltip::after {
+  content: attr(data-tooltip);
+  @apply absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 px-2 py-1 text-xs rounded bg-dark-elevated text-dark-text-primary whitespace-nowrap opacity-0 pointer-events-none transition-opacity duration-200;
+}
+
+.tooltip:hover::after {
+  @apply opacity-100;
+}
+
+body.light .tooltip::after {
+  @apply bg-gray-800 text-white;
+}

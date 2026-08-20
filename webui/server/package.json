@@ -1,0 +1,27 @@
+{
+  "name": "novel-webui-server",
+  "version": "1.0.0",
+  "description": "Novel Writer Style CN WebUI Server",
+  "main": "src/index.js",
+  "scripts": {
+    "dev": "node src/index.js",
+    "start": "node src/index.js",
+    "test": "echo \"No tests yet\" && exit 0"
+  },
+  "keywords": [
+    "novel",
+    "webui",
+    "style-learning"
+  ],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "multer": "^2.0.2",
+    "socket.io": "^4.8.3",
+    "ws": "^8.19.0"
+  }
+}
